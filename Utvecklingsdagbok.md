@@ -2,6 +2,19 @@
 ## This page will be written in Swedish.
 
 ***
+## 07/03-2019
+### Vad gjort idag?
+* Uppdaterat skissen
+* Skapat en grundlig layout för hur index och cart sidan ska byggas
+* Byggt en bild karusel för första sidan där olika bilder kommer visas
+
+### Vad göra nästa gång?
+* Forstätta med grundlayouten för första sidan samt ev på kundvagnen
+
+### Vad gått fel?
+* Bråkat lite med Js men inget har gått "fel"
+
+***
 
 ## 28/02-2019
 ### Vad gjort idag?

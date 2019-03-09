@@ -2,6 +2,20 @@
 ## This page will be written in Swedish.
 
 ***
+## 09/03-2019
+### Vad gjort idag?
+* Skapat dynamiska produktsidor som genereras beroende på data lagrad i en yaml fil. (enbart html)
+* Skapat dynamiska bild karuseller
+* Bildkarusellernas Media Querys
+* Mindre optimeringar
+
+### Vad göra nästa gång?
+* Forstatt arbete med grundlayouten 
+
+### Vad gått fel?
+* JS skrivande dynamiskt i Ruby var en ny upplevelse
+
+***
 ## 07/03-2019
 ### Vad gjort idag?
 * Uppdaterat skissen

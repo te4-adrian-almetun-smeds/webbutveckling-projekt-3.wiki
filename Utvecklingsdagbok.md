@@ -1,5 +1,18 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
+***
+## 14/03-2019
+### Vad gjort idag?
+* Skapat ett färgtema
+* Implementerat färgtemat
+* Fixat layouten på produktsidorna
+
+### Vad göra nästa gång?
+* Fortsatt css styling
+* Lägga till mer content
+
+### Vad gått fel?
+* SASS variabler..
 
 ***
 ## 09/03-2019

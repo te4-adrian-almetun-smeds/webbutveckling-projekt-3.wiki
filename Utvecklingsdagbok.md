@@ -1,6 +1,20 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
 ***
+## 21/03-2019
+### Vad gjort idag?
+* Lagt till nya bilder
+* Lagt till nytt inehåll
+* Fixat en carousel bugg relaterad till bilder
+
+### Vad göra nästa gång?
+* Lägga till nytt inehåll
+* Mer css styling*
+
+### Vad gått fel?
+* Stasis låser ut mig ur mina mappar. ACCES DENIED
+
+***
 ## 14/03-2019
 ### Vad gjort idag?
 * Skapat ett färgtema

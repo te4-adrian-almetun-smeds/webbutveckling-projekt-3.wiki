@@ -6,6 +6,11 @@
 * Mer inehåll dvs, bilder, text inlagt
 * Major desktop style overhaul
 * Mindre optimering och cleanup
+* Varukorgs funktionalitet. Renderas baserat på vad du har lagt till i varukorgen.**
+<br>
+  ** Du kan inte ta bort eller ändra kvantiteten av ett specifikt föremål
+<br>
+  ** Sidan saknar viss styling.
 
 ### Vad göra nästa gång?
 * Mer inehåll, bilder/text

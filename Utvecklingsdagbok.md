@@ -1,6 +1,21 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
 ***
+## 25/03-2019
+### Vad gjort idag?
+* Mer inehåll dvs, bilder, text inlagt
+* Major desktop style overhaul
+* Mindre optimering och cleanup
+
+### Vad göra nästa gång?
+* Mer inehåll, bilder/text
+* Mer desktop anpassning
+* Varukorg sida - fortsatt arbete
+* Om sida skapas
+
+### Vad gått fel?
+* Stasis låser ut mig ur mina mappar. ACCES DENIED
+***
 ## 21/03-2019
 ### Vad gjort idag?
 * Lagt till nya bilder

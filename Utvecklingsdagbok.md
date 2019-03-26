@@ -1,6 +1,21 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
 ***
+## 26/03-2019
+### Vad gjort idag?
+* Mer inehåll dvs, bilder, text inlagt
+* Rabbat banners placerade på respektive plats
+* Bugg fix relaterad till summan i kundvagnen
+* Mindre stil ändringar
+* Om sidan har fått inehåll
+* Desktop anpassning färdig
+### Vad gått fel?
+
+### Vad göra nästa gång?
+* Mer inehåll ska läggas till. Bilder/text
+* Ev, footer redesign
+* Styla färdigt kundvagnen
+***
 ## 25/03-2019
 ### Vad gjort idag?
 * Mer inehåll dvs, bilder, text inlagt

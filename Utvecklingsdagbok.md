@@ -1,6 +1,14 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
 ***
+## 27/03-2019
+### Vad gjort idag?
+* Lagt till funktionalitet för att addera flera föremål till kundvagnen. (Öka kvantiteten på en)
+* Liter mer css styling på kundvagns sidan
+### Vad gått fel?
+### Vad göra nästa gång?
+* Lägga till det sista inehållet
+***
 ## 26/03-2019
 ### Vad gjort idag?
 * Mer inehåll dvs, bilder, text inlagt

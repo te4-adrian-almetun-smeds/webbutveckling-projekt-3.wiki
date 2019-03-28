@@ -1,6 +1,17 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
 ***
+## 29/03-2019
+### Vad gjort idag?
+* Fixat så att produkter inte dupliceras i varukorgen
+* Lagt till skugga på knappar och liknande
+* Uppdaterat skisserna till mer korrekta
+### Vad gått fel?
+* Inte optimal tidsanvändning
+### Vad göra nästa gång?
+* Mer inehåll
+* Korrigera reklam bannern på produktsidorna på desktop. (Göra de mer avlånga)
+***
 ## 27/03-2019
 ### Vad gjort idag?
 * Lagt till funktionalitet för att addera flera föremål till kundvagnen. (Öka kvantiteten på en)

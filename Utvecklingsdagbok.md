@@ -1,7 +1,14 @@
 # Welcome to the webbutveckling-projekt-3 wiki!
 ## This page will be written in Swedish.
-***
+*** 
 ## 29/03-2019
+### Vad gjort idag?
+* Skapat film
+* Korrigerat små fel
+### Vad gått fel?
+### Vad göra nästa gång?
+***
+## 28/03-2019
 ### Vad gjort idag?
 * Fixat så att produkter inte dupliceras i varukorgen
 * Lagt till skugga på knappar och liknande
@@ -102,22 +109,27 @@
 * Uppdaterat skissen
 * Skapat en grundlig layout för hur index och cart sidan ska byggas
 * Byggt en bild karusel för första sidan där olika bilder kommer visas
-
 ### Vad göra nästa gång?
 * Forstätta med grundlayouten för första sidan samt ev på kundvagnen
-
 ### Vad gått fel?
 * Bråkat lite med Js men inget har gått "fel"
-
 ***
-
 ## 28/02-2019
 ### Vad gjort idag?
 * Skapat skisser med layout för sidan
-
 ### Vad göra nästa gång?
 * Påbörja skrivandet av kod som ska stå till grund för layouten
 * Eventuellt skapa data för de produkter som ska "säljas"
-
 ### Vad gått fel?
 * De vanliga XD problemen men.. Inga stora problem.
+***
+## Slutet
+### Vad blev jag stoltast med?
+* Bildkarusellerna på index sidan och hur de skapas dynamiskt
+* Text-wrappingen runt bilden på about us sidan är tillfredsställande att se på.
+* Load time på max ca 7s på alla sidor kontra projekt två med 2,5m på ena sidan.
+### Vad var svårast?
+* Bild optimering, mina Photoshop kunskaper är fortfarande begränsade.
+### Vilka förbättringar kan du göra?
+* Mer "elegant" design. Mer modern
+* Mer anpassning på produktsidorna för mobila enheter
